@@ -1,4 +1,4 @@
-        Förbättra:
+Förbättra:
 
 	•	Strukturera upp Trello med tre spalter ”to do”, ”doing” och ”done”. 
 
