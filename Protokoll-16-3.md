@@ -10,6 +10,7 @@ Johanne - GUI layout med klocka och datum
 
 Madde - GUI layout med klocka och datum  
 
+  
 
 Problem:  
 
@@ -17,6 +18,7 @@ XML (alla har det som problem)
 
 Clara, Emil & Oliver - GitHub gitignore är fel (metadata försvinner ej)  
 
+  
 
 Ska göra:  
 
