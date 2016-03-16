@@ -1,4 +1,4 @@
-Har gjort:  
+**Har gjort:**  
 
 Oliver - Kolla XML försöka hitta lösningar  
 
@@ -12,7 +12,7 @@ Madde - GUI layout med klocka och datum
 
   
 
-Problem:  
+**Problem:  **
 
 XML (alla har det som problem)  
 
@@ -20,7 +20,7 @@ Clara, Emil & Oliver - GitHub gitignore är fel (metadata försvinner ej)
 
   
 
-Ska göra:  
+**Ska göra: ** 
 
 Fixa github gitignore till samtliga.  
 
